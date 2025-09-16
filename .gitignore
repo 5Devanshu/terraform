@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars.json
+*.tfplan
+
+# Local .terraformrc files
+.terraformrc
+terraform.rc
+
+# Provider-specific
+.terraform.d/plugin-cache
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
